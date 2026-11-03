@@ -7,7 +7,7 @@ gloria_vrs = 59;
 
 year = 2021;
 
-stressor = {'ghg_ar6','VA_Net_Surplus','VA_Subsidies_Production','VA_Taxes_Production','employment_skill_high','employment_skill_middle','employment_skill_low'};
+stressor = {'ghg_ar6','VA_Net_Surplus','VA_Subsidies_Production','VA_Taxes_Production','employment_skill_high','employment_skill_middle','employment_skill_low','VA_Compensation_Employees'};
 % ,
 
 nbr_sectors_ixp = 240;
