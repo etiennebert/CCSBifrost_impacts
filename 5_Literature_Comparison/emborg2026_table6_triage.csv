@@ -1,0 +1,14 @@
+Table 6 row (Emborg et al. 2026),reference flow,transport/storage cells (kgCO2e/RF),convertible to % of CO2?,use in the comparison graph
+Yujia et al. (2014),per ton CO2,pipeline 1.8-2.1; injection 7.1-8.2,YES,0.9-1.0% -- IN THE GRAPH (pipeline group)
+Hospital-Benito et al. (2023),1 kg CO2 captured,pipeline 0.002; injection 0.004; preparatory 0.0001,YES,0.6% -- ADDED TO THE GRAPH (pipeline group)
+Burger et al. (2024b),1 ton CO2 stored,truck 80-150; injection & storage 5,yes (8.5-15.5%),"consistent with the Burger et al. 2024 row already in the graph (5-15%, transport stage, taken from the IJGGC paper)"
+Kim et al. (2019),0.7 Mt CO2 captured per year,transport 0.1; injection 0.01 (Mt-scale units),uncertain,net-stored 0.64 -> in panel (b) as 36%; its per-process transport cells remain excluded from panel (a)
+Lerche Raadal & Saur (2022),1 ton CO2 stored,process level '-',full chain only,"in panel (b) (full chain incl. capture, 3-13%)"
+Shu et al. (2023a),"1 t captured, transported and stored",process level '-',full chain only,"in panel (b) (full chain incl. capture, 5-12%)"
+Kev et al. (2023),1 ton CO2 captured,transport '-',no,"in panel (b) (full chain incl. capture, 64-73%)"
+Gallego Davila et al. (2023a),1 ton grey cement clinker,injection & storage 30-50,no,"per tonne of CLINKER, not of CO2; conversion needs their capture ratio"
+"Bisinella et al. (2021, 2022)",1 ton wet MSW,transport 29 / 39,no,per tonne of WASTE; the 2.3-3.4% shipping row in the graph comes from the 2022 paper itself
+Bello et al. (2020),1 km of distance travelled,0.04-0.06 per km,no,distance-based reference flow
+Antonini et al. (2020),1 MJ of compressed H2,0.003-0.006 t/RF,no,per MJ of hydrogen
+"Volkart, Iribarren, Lacy, Troy, Navajas, An, Leonzio, Boakes, ... (18 rows)",per kWh / per product,'Not reported at a process-level',no,transport & storage not separable from the chain
+ALL 33 (value-chain efficiency column),-,net-stored 27-98% of captured,context,"PLOTTED as panel (b): 19 studies' chain emissions = 100 - net-stored, incl. capture (not comparable with the midstream panel)"

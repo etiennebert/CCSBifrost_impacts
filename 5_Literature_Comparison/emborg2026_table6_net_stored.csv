@@ -1,0 +1,20 @@
+study,net stored low (%),net stored high (%),as printed in Table 6,transport mode (review Table 5),plotted in panel (b),exclusion reason
+Bisinella et al. 2021 - waste-to-energy,94,98,94-98%,"ship, 1,000 km",True,
+Bisinella et al. 2022 - waste-to-energy,95,95,0.95,"ship, 1,150 km",True,
+Facchino et al. 2022 - NGCC power,89,97,89-97%,none in boundary,False,transport not within the system boundary
+Lerche Raadal & Saur 2022 - steam production,87,97,87-97%,ship 700 km + offsh. pipe (per review Table 5; paper defers to its ref. 23),True,
+Mio et al. 2023 - steel,90,95,90-95%,not specified,False,transport included but mode not specified in Tables 5-6
+"Shu et al. 2023 - cement, steel, NGCC",88,95,88-95%,"pipelines, 1,000 km",True,
+Boakes et al. 2023 - waste incineration,90,90,0.9,"ship, 470 km",True,
+Haran et al. 2023 - coal power,79,83,79-83%,"pipeline, 200 km",True,
+Troy et al. 2016 - coal power,74,77,74-77%,"pipeline, 400 km",True,
+Young et al. 2019 - various processes,62,82,62-82%,pipeline (588 km only in review Table 5),True,
+Yang et al. 2019 - coal power,62,77,62-77%,"pipeline, 200 km",True,
+Kim et al. 2019 - coal power,64,64,0.64,"pipeline, 100 km",True,
+Stefanica et al. 2016 - lignite power,62,62,0.62,none (capture only),False,"cradle-to-gate, capture only"
+Iribarren et al. 2013 - coal power,56,73,56-73%,"pipeline, 680 km",True,
+Burger et al. 2024 - various processes,50,70,50-70%,"truck 4,304 km + ship/pipe",False,truck-dominated inland chains
+Volkart et al. 2013 - power and cement,39,92,39-92%,"pipeline, 200-400 km",True,
+Xie et al. 2023 - coal-to-liquid,28,57,28-57%,pipeline,True,
+Kev et al. 2023 - coal power,27,36,27-36%,"pipeline, 850 km",True,
+Lacy et al. 2015 - NGCC power,21,36,21-36%,"onshore pipeline, 91.5 km (EOR)",True,

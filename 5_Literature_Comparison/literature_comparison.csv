@@ -1,0 +1,16 @@
+group,study,plotted in panel (a),low (% of CO2),high (% of CO2),note
+this,"This study - Scopes 1-3, all hypotheses (MRIO)",True,9.3,10.4,headline; per t stored
+this,This study - ship-based Phase 1 alone,True,12.0,13.0,2021 Danish grid
+this,This study - Scopes 1 and 2 only,True,2.3,2.8,fuel and electricity
+ship,"Emborg et al. 2024 - 18 Mtpa, Southeast Asia",True,11.7,11.7,70+23+12+10+2 = 117 kg/t; no truck leg
+ship,"Emborg et al. 2024 - 0.3 Mtpa, ship (DK)",True,6.5,6.5,19+3+43+0.2 = 65.2 kg/t; truck leg (27) excluded
+ship,"Emborg et al. 2024 - 1.5 Mtpa, ship (DK)",True,7.4,7.4,38+6+27+1+2 = 74 kg/t; truck leg (4) excluded
+ship,"Emborg et al. 2024 - 3.5 Mtpa, ship (DK-SE)",True,6.6,6.6,22+6+33+1+4 = 66 kg/t; truck leg (2) excluded
+ship,"Emborg et al. 2024 - 10 Mtpa, ship + offshore pipeline",True,5.3,5.3,20+6+18+7+2 = 53 kg/t; truck leg (1) excluded
+shipx,Carbon Limits & Northern Lights 2023 - LCA incl. Scope 3; liq. by customer,False,2.6,2.6,full value-chain LCA incl. scope 3; CO2 arrives 'already liquified by the customer'; 91% ship fuel
+shipx,"Bisinella et al. 2022 - shipping 1,150 km only",False,2.3,2.3,"WM&R 40(1): '0.02 kg CO2-eq per metric tonne transported per km' x 1,150 km = 23 kg/t; liquefaction booked upstream with capture"
+shipx,Element Energy 2018 - ship fuel + liquefaction electricity,False,,2.0,'In most cases emissions stay below 2% of the transported CO2 quantity' (upper bound; ships' own LCA excluded)
+pipe,Quest 2015-2022 - compression + 64 km pipeline (operator-reported),False,6.9,8.2,"0.027/0.371 (7.3%), 0.077/1.11 (6.9%) IEAGHG Table 22; 0.08/0.971 (8.2%) 2022 report"
+pipe,"Yujia et al. 2014 - pipeline + injection, 50 km",False,0.9,1.0,review Table 6: (1.8-2.1)+(7.1-8.2) kg/t
+pipe,Hospital-Benito et al. 2023 - pipeline + injection (H2 plant),False,0.6,0.6,review Table 6: 0.002+0.004+0.0001 kg/kg
+pipe,Koornneef et al. 2008 - 50 km pipeline + injection,False,0.5,1.0,NOT VERIFIED against the primary source (paywalled); confirm or remove

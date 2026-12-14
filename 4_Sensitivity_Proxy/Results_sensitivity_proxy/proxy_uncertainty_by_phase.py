@@ -4,13 +4,19 @@ hypothesis and every project phase, with the uncertainty that comes from the cho
 
 Same inputs and same principle as proxy_sensitivity.py (spend x unit footprints), with two differences:
   - the results are split by project phase (Phase 1, 2, 3) as well as by hypothesis;
-  - the Monte-Carlo can give each classification a probability. Two weightings are available:
+  - the Monte-Carlo can give each classification a probability. Four weightings are available:
         "equal"     every plausible sector of an item equally likely (the convention of the SI; the draws
                     are the same as in proxy_sensitivity.py, so the whole-project ranges match Table S15)
         "50-35-15"  50 % the sector used in the article, 35 % the first alternative, 15 % the second
                     (items with a single alternative: 50 % / 50 %; items without alternative stay as they are)
+        "70-20-10"  70 % the article's sector, 20 % / 10 % the alternatives (single alternative: 70 % / 30 %)
+                    -- a weighting that favours the classification of the article
+        "20-40-40"  20 % the article's sector, 40 % / 40 % the alternatives (single alternative: 30 % / 70 %)
+                    -- a weighting that favours the alternatives, i.e. the least favourable case for the article
     Run:  python proxy_uncertainty_by_phase.py            (equal weights)
           python proxy_uncertainty_by_phase.py 50-35-15
+          python proxy_uncertainty_by_phase.py 70-20-10
+          python proxy_uncertainty_by_phase.py 20-40-40
 The bars of the figures are the results of the article (the sectors actually used); the whiskers are
 the 5th-95th percentile range of the Monte-Carlo.
 
@@ -39,7 +45,9 @@ OUT_DIR  = Path(__file__).resolve().parent
 
 WEIGHTING = sys.argv[1] if len(sys.argv) > 1 else "equal"
 WEIGHTS_OF = {"equal":    {1: [1.0], 2: [0.50, 0.50], 3: [1 / 3, 1 / 3, 1 / 3]},
-              "50-35-15": {1: [1.0], 2: [0.50, 0.50], 3: [0.50, 0.35, 0.15]}}   # probability of [article's sector, alternative 1, alternative 2]
+              "50-35-15": {1: [1.0], 2: [0.50, 0.50], 3: [0.50, 0.35, 0.15]},    # probability of [article's sector, alternative 1, alternative 2]
+              "70-20-10": {1: [1.0], 2: [0.70, 0.30], 3: [0.70, 0.20, 0.10]},    # favours the article's classification
+              "20-40-40": {1: [1.0], 2: [0.30, 0.70], 3: [0.20, 0.40, 0.40]}}    # favours the alternatives
 WEIGHTS = WEIGHTS_OF[WEIGHTING]
 N_DRAWS = 10000
 HYPS = ["A1", "A2", "A3", "B1", "B2", "B3"]

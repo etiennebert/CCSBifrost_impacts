@@ -1,0 +1,13 @@
+,0.3 Mtpa (DK),1.5 Mtpa (DK),3.5 Mtpa (DK-SE),10 Mtpa (ship+pipe),17.96 Mtpa (SE Asia)
+Capture and conditioning,0.0,146.0,100.0,112.0,417.0
+Liquefaction,19.0,38.0,22.0,20.0,70.0
+Truck transport,27.0,4.0,2.0,1.0,0.0
+Interim storage,3.0,6.0,6.0,6.0,23.0
+Vessel transport,43.0,27.0,33.0,18.0,12.0
+Pipeline transport,0.0,1.0,1.0,7.0,10.0
+Permanent storage,0.2,2.0,4.0,2.0,2.0
+Total printed in Table 4,93.0,225.0,168.0,165.0,534.0
+Sum of transport & storage (excl. capture and conditioning),92.2,78.0,68.0,54.0,117.0
+= % of the CO2 captured (incl. truck; not plotted),9.22,7.8,6.8,5.4,11.7
+Sum excluding also the truck legs (emitter-to-port stage is outside this study's boundary),65.2,74.0,66.0,53.0,117.0
+= % of the CO2 captured (plotted in panel a),6.52,7.4,6.6,5.3,11.7
